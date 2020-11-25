@@ -1,5 +1,4 @@
-This wiki is divided into two sections:
-
+# Documentation
 ### 📱 [Routes](https://github.com/yunseonghur/respect_me_generation/wiki/Routes)
 ### 🧰 [Components](https://github.com/yunseonghur/respect_me_generation/wiki/Components)
 ### 🐛 [Known Bugs](https://github.com/yunseonghur/respect_me_generation/wiki/Known-Bugs)
