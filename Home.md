@@ -2,6 +2,7 @@ This wiki is divided into two sections:
 
 ### [Routes](https://github.com/yunseonghur/respect_me_generation/wiki/Routes)
 ### [Components](https://github.com/yunseonghur/respect_me_generation/wiki/Components)
-### Known Bugs
+### [Known Bugs](https://github.com/yunseonghur/respect_me_generation/wiki/Known-Bugs)
 
-Instructions on how to launch app are on the main page.
+### Features wishlist
+Some things we wanted to do, but didn't have time for in this project:
