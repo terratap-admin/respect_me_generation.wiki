@@ -1,7 +1,12 @@
 # Documentation
 This page gives more detailed documentation on react components and routes (pages).
 ## Routes
-
+| Route        | Related Pages           | Details  |
+| :------------- |:-------------| :-----|
+| `Dashboard`  | `CommunityBoard`, `Challenges`, `Achievement`, `SavedResources` | The first page user sees after login in. |
+| `CommunityBoard`      | `Cards`, `VideoDisplay` | A larger space for displaying all cards and videos. |
+| `Login` |       |    Implemented [Firebase Authentication](https://firebase.google.com/docs/auth) for logging in with a Google account and FirebaseUI for the pre-built log in button. Users are redirected to dashboard on successful login. |
+| `Resources` |     |    Resource articles are displayed from database. |
 
 ## Components
 
