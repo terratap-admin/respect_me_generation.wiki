@@ -52,7 +52,8 @@ This page gives more detailed documentation on react components and routes (page
 
 ## Known Bugs
 - `Dashboard`: there is a small lag between the landing page and dashboard when logging in, 
-and any time user lands on dashboard while contents are loading.  
+and any time user lands on dashboard while contents are loading.
+- please check [here](https://docs.google.com/spreadsheets/d/1yC0R1bHxhKbuXDERzn41fj7qwta5W1ie41A7sgpfG3Q/edit#gid=0) for more bugs/areas for improvements that were found during some testing
 
 
 # ✨ Features wishlist
